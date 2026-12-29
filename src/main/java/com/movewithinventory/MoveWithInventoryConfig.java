@@ -16,7 +16,7 @@ public interface MoveWithInventoryConfig extends Config
 	)
 	default boolean showSidebar()
 	{
-		return true;
+		return false;
 	}
 
 	@ConfigItem(

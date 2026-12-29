@@ -42,7 +42,7 @@ import net.runelite.client.util.Text;
 
 @PluginDescriptor(
 	name = "Move With Inventory",
-	description = "Moves the overlays you choose between two saved positions when the inventory opens and closes",
+	description = "Moves selected overlays between two saved positions, one for when the inventory is open and one for when it is closed.",
 	tags = {"overlay", "layout", "position", "preset", "side", "panel"}
 )
 public class MoveWithInventoryPlugin extends Plugin
